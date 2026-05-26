@@ -1,0 +1,29 @@
+# Ignore environment files and credentials
+.env
+.env.*
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Editor/temp files
+.DS_Store
+.idea/
+.vscode/
+
+# Byte-compiled / optimized / DLL files
+*.pyc
+
+# Distribution / packaging
+build/
+dist/
+
+# MinIO data (if present locally)
+minio_data/

@@ -1,0 +1,13 @@
+# Exclude local env and VCS from Docker build context
+.env
+.env.*
+.git
+__pycache__
+*.pyc
+*.pyo
+venv
+.venv
+dist
+build
+*.egg-info
+.DS_Store
